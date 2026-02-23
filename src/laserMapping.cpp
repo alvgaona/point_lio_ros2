@@ -5,7 +5,7 @@
 
 #include <cmath>
 #include <cstdio>
-#include <malloc.h>
+#include <cstdlib>
 #include <nav_msgs/msg/odometry.hpp>
 #include <nav_msgs/msg/path.hpp>
 #include <pcl/filters/voxel_grid.h>
